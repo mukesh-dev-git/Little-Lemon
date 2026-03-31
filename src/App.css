@@ -1,0 +1,93 @@
+/* src/App.css */
+
+:root {
+  --primary-color: #495E57; /* Olive Green */
+  --secondary-color: #F4CE14; /* Lemon Yellow */
+  --highlight-light: #EDEFEE;
+  --highlight-dark: #333333;
+}
+
+body {
+  font-family: 'Karla', sans-serif;
+  margin: 0;
+  background-color: var(--highlight-light);
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Booking Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px !important; /* Overriding the inline style for better UI */
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+  color: var(--highlight-dark);
+  margin-bottom: -10px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(73, 94, 87, 0.3);
+}
+
+/* Responsive Button */
+input[type="submit"] {
+  background-color: var(--secondary-color);
+  color: var(--highlight-dark);
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  padding: 15px;
+}
+
+input[type="submit"]:hover {
+  background-color: #e2bd12;
+  transform: scale(1.02);
+}
+
+input[type="submit"]:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+  main {
+    margin: 10px;
+    padding: 15px;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+  }
+}
